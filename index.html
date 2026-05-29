@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rob Keanu Lopoy | BSIT Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">RKL<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-content">
+      <p class="hero-tag">// BSIT — Programming Track</p>
+      <h1 class="hero-name">Rob Keanu<br /><span class="accent">Lopoy</span></h1>
+      <p class="hero-sub">Building clean, functional web experiences.<br />Terraria mod developer · passionate about code, logic, and design.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-terminal">
+      <div class="terminal-bar">
+        <span class="t-dot red"></span>
+        <span class="t-dot yellow"></span>
+        <span class="t-dot green"></span>
+        <span class="t-title">~/portfolio</span>
+      </div>
+      <div class="terminal-body" id="terminal-body">
+        <p><span class="t-prompt">$</span> whoami</p>
+        <p class="t-out">Rob Keanu Lopoy</p>
+        <p><span class="t-prompt">$</span> cat role.txt</p>
+        <p class="t-out">IT Student | Web Developer | Terraria Mod Dev</p>
+        <p><span class="t-prompt">$</span> ls skills/</p>
+        <p class="t-out">C#  Java  HTML  CSS  JS  MySQL</p>
+        <p><span class="t-prompt">$</span> <span class="cursor">█</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title"><span class="line-accent">01.</span> About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Hey! I'm <strong>Rob Keanu Lopoy</strong>, a Bachelor of Science in Information Technology student specializing in Programming. I enjoy building web applications and solving problems through clean, efficient code.</p>
+          <p>I'm comfortable building with C# and Java on the application side, crafting interfaces with HTML, CSS, and JavaScript, and persisting data with MySQL.</p>
+          <p>I'm also a <strong>Terraria mod developer</strong>, building custom content with C# through tModLoader — from items and NPCs to full gameplay systems.</p>
+          <p>When I'm not coding, I'm exploring new frameworks, tinkering with personal projects, or leveling up my skills through online courses and challenges.</p>
+          <div class="about-tags">
+            <span class="tag">Terraria Mod Developer</span>
+            <span class="tag">Problem Solver</span>
+            <span class="tag">Team Player</span>
+            <span class="tag">Fast Learner</span>
+            <span class="tag">Detail-Oriented</span>
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="avatar-ring">
+            <img src="images/profile.png" alt="Rob Keanu Lopoy" class="avatar-photo" />
+          </div>
+          <div class="about-info">
+            <div class="info-row"><span class="info-label">Name</span><span class="info-val">Rob Keanu Lopoy</span></div>
+            <div class="info-row"><span class="info-label">Program</span><span class="info-val">BSIT — Programming</span></div>
+            <div class="info-row"><span class="info-label">Also</span><span class="info-val">Terraria Mod Developer</span></div>
+            <div class="info-row"><span class="info-label">Email</span><span class="info-val">robkeanu@email.com</span></div>
+            <div class="info-row"><span class="info-label">Location</span><span class="info-val">Philippines</span></div>
+            <div class="info-row"><span class="info-label">Status</span><span class="info-val badge-green">Open to opportunities</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title"><span class="line-accent">02.</span> Skills</h2>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Programming</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <span class="skill-name">C#</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="80"></div></div>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Java</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="78"></div></div>
+              <span class="skill-pct">78%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Web</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <span class="skill-name">HTML</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="90"></div></div>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">CSS</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="85"></div></div>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">JavaScript</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="82"></div></div>
+              <span class="skill-pct">82%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Database</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <span class="skill-name">MySQL</span>
+              <div class="skill-bar"><div class="skill-fill" data-pct="75"></div></div>
+              <span class="skill-pct">75%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="skills-tags">
+        <span class="skill-chip">C#</span>
+        <span class="skill-chip">Java</span>
+        <span class="skill-chip">MySQL</span>
+        <span class="skill-chip">HTML</span>
+        <span class="skill-chip">CSS</span>
+        <span class="skill-chip">JS</span>
+        <span class="skill-chip">tModLoader</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title"><span class="line-accent">03.</span> Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured-card">
+          <div class="project-header">
+            <span class="project-num">01</span>
+            <div class="project-links">
+              <a href="https://github.com/CupOfRob/libraryapp" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub">⌥ Code</a>
+            </div>
+          </div>
+          <h3 class="project-title">Library App</h3>
+          <p class="project-desc">A full-stack library management system with a web frontend and API backend for cataloging books, managing borrowers, and handling library operations.</p>
+          <div class="project-stack">
+            <span class="stack-tag">JavaScript</span>
+            <span class="stack-tag">PHP</span>
+            <span class="stack-tag">MySQL</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-num">02</span>
+            <div class="project-links">
+              <a href="https://github.com/CupOfRob/Radiant-Vision" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub">⌥ Code</a>
+            </div>
+          </div>
+          <h3 class="project-title">Radiant Vision</h3>
+          <p class="project-desc">An interactive web comic experience built with HTML, featuring panel navigation and visual storytelling for an engaging reader flow.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-num">03</span>
+          </div>
+          <h3 class="project-title">Rental Management System</h3>
+          <p class="project-desc">A desktop application for tracking rental properties, tenants, payments, and lease records. Built as a coursework project without a public repository.</p>
+          <div class="project-stack">
+            <span class="stack-tag">C#</span>
+            <span class="stack-tag">MySQL</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section section-alt" id="achievements">
+    <div class="container">
+      <h2 class="section-title"><span class="line-accent">04.</span> Achievements & Certificates</h2>
+      <div class="achievements-grid">
+
+        <div class="achievement-card achievement-card--image">
+          <img src="images/oracle-java-fundamentals.png" alt="Oracle Academy Java Fundamentals certificate" class="ach-image" />
+          <div class="ach-content">
+            <h3 class="ach-title">Java Fundamentals</h3>
+            <p class="ach-detail">Oracle Academy · June 19, 2024</p>
+            <span class="ach-badge">Certificate</span>
+          </div>
+        </div>
+
+        <div class="achievement-card achievement-card--image">
+          <img src="images/writing-wizard.png" alt="Writing Wizard badge for Rizal's Life and Works" class="ach-image ach-image--badge" />
+          <div class="ach-content">
+            <h3 class="ach-title">Writing Wizard</h3>
+            <p class="ach-detail">Rizal's Life and Works · Oct 20, 2023</p>
+            <span class="ach-badge">Award</span>
+          </div>
+        </div>
+
+        <div class="achievement-card">
+          <div class="ach-icon">📘</div>
+          <div class="ach-content">
+            <h3 class="ach-title">SAP Certification</h3>
+            <p class="ach-detail">Completed · 2025</p>
+            <span class="ach-badge">Certificate</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title"><span class="line-accent">05.</span> Contact</h2>
+      <div class="contact-wrapper">
+        <div class="contact-text">
+          <p>Have a project in mind, want to collaborate, or just want to say hi? Feel free to reach out — I'll get back to you as soon as I can.</p>
+          <div class="contact-links">
+            <a href="mailto:robkeanu@email.com" class="contact-link">
+              <span class="cl-icon">✉</span> robkeanu@email.com
+            </a>
+            <a href="https://github.com/CupOfRob" target="_blank" rel="noopener noreferrer" class="contact-link">
+              <span class="cl-icon">⌥</span> github.com/CupOfRob
+            </a>
+            <a href="https://linkedin.com/" target="_blank" class="contact-link">
+              <span class="cl-icon">in</span> linkedin.com/in/robkeanu
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="handleForm(event)">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message ↗</button>
+          <p class="form-success" id="form-success">✓ Message sent! I'll be in touch soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Built with HTML, CSS & JS by <strong>Rob Keanu Lopoy</strong> · Deployed on Vercel</p>
+    <p class="footer-sub">© 2026 All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
